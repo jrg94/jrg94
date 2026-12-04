@@ -1,15 +1,17 @@
 # Welcome to My Profile!
 
-This week's code snippet, Hello World in Vimscript, is brought to you by [Subete](https://subete.jeremygrifski.com/en/latest/) and the [Sample Programs repo](https://sampleprograms.io/).
+This week's code snippet, Hello World in Frege, is brought to you by [Subete](https://subete.jeremygrifski.com/en/latest/) and the [Sample Programs repo](https://sampleprograms.io/).
 
-```Vimscript
-func! Main()
-    echo "Hello, World!"
-endfunc
+```Frege
+module HelloWorld where
+
+main :: IO ()
+main = do putStrLn "Hello, World!"
 ```
 
 Below you'll find an up-to-date list of articles by me on [The Renegade Coder](https://therenegadecoder.com). For ease of browsing, emojis let you know the article category (i.e., blog: :black_nib:, code: :computer:, meta: :thought_balloon:, teach: :apple:)
 
+- :black_nib: [You Should’ve Said No](https://therenegadecoder.com/blog/you-shouldve-said-no/)
 - :apple: [No, It’s Not Just You: Hackathons Suck Now](https://therenegadecoder.com/teach/no-its-not-just-you-hackathons-suck-now/)
 - :black_nib: [Academics Are Turning on AI Companies](https://therenegadecoder.com/blog/academics-are-turning-on-ai-companies/)
 - :black_nib: [I’m Dabbling in Dungeons & Dragons](https://therenegadecoder.com/blog/im-dabbling-in-dungeons-dragons/)
@@ -19,7 +21,6 @@ Below you'll find an up-to-date list of articles by me on [The Renegade Coder](h
 - :black_nib: [Yet Another Consequence of Car-Centric Infrastructure](https://therenegadecoder.com/blog/yet-another-consequence-of-car-centric-infrastructure/)
 - :apple: [What’s More Important: Having Knowledge or Knowing How to Access Knowledge?](https://therenegadecoder.com/teach/whats-more-important-having-knowledge-or-knowing-how-to-access-knowledge/)
 - :black_nib: [Generative AI Lets You Be as Delusional as a CEO](https://therenegadecoder.com/blog/generative-ai-lets-you-be-as-delusional-as-a-ceo/)
-- :black_nib: [Recommended Reading: “The Law of Leaky Abstractions” by Joel Spolsky](https://therenegadecoder.com/blog/recommended-reading-the-law-of-leaky-abstractions-by-joel-spolsky/)
 
 Also, here are some fun links you can use to support my work.
 
@@ -32,4 +33,4 @@ Also, here are some fun links you can use to support my work.
 
 ***
 
-This document was automatically rendered on 2026-11-27 using [SnakeMD](https://www.snakemd.io).
+This document was automatically rendered on 2026-12-04 using [SnakeMD](https://www.snakemd.io).
