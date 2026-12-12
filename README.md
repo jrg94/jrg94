@@ -1,16 +1,48 @@
 # Welcome to My Profile!
 
-This week's code snippet, Hello World in Frege, is brought to you by [Subete](https://subete.jeremygrifski.com/en/latest/) and the [Sample Programs repo](https://sampleprograms.io/).
+This week's code snippet, Rot13 in Dart, is brought to you by [Subete](https://subete.jeremygrifski.com/en/latest/) and the [Sample Programs repo](https://sampleprograms.io/).
 
-```Frege
-module HelloWorld where
+```Dart
+import 'dart:io';
 
-main :: IO ()
-main = do putStrLn "Hello, World!"
+main(List<String> args) {
+  if (args.isEmpty || args[0].isEmpty) {
+    print("Usage: please provide a string to encrypt");
+    exit(1);
+  } else {
+    print( rot13(args[0]) );
+  }
+}
+
+String rot13(String input) {
+  int aLower = "a".codeUnitAt(0);
+  int aUpper = "A".codeUnitAt(0);
+  int nLower = "n".codeUnitAt(0);
+  int nUpper = "N".codeUnitAt(0);
+  int zLower = "z".codeUnitAt(0);
+  int zUpper = "Z".codeUnitAt(0);
+
+  List<String> coded = [];
+
+  input.codeUnits.forEach((char) {
+    if ((char >= aLower && char < nLower) ||
+        (char >= aUpper && char < nUpper)) {
+      coded.add(new String.fromCharCode(char + 13));
+    } else if ((char >= nLower && char <= zLower) ||
+        (char >= nUpper && char <= zUpper)) {
+      coded.add(new String.fromCharCode(char - 13));
+    } else {
+      coded.add(new String.fromCharCode(char));
+    }
+  });
+
+  return coded.join();
+}
 ```
 
 Below you'll find an up-to-date list of articles by me on [The Renegade Coder](https://therenegadecoder.com). For ease of browsing, emojis let you know the article category (i.e., blog: :black_nib:, code: :computer:, meta: :thought_balloon:, teach: :apple:)
 
+- :apple: [r/Professors Is Right: College Teaching Is Painful Now](https://therenegadecoder.com/teach/r-professors-is-right-college-teaching-is-painful-now/)
 - :black_nib: [You Should’ve Said No](https://therenegadecoder.com/blog/you-shouldve-said-no/)
 - :apple: [No, It’s Not Just You: Hackathons Suck Now](https://therenegadecoder.com/teach/no-its-not-just-you-hackathons-suck-now/)
 - :black_nib: [Academics Are Turning on AI Companies](https://therenegadecoder.com/blog/academics-are-turning-on-ai-companies/)
@@ -20,7 +52,6 @@ Below you'll find an up-to-date list of articles by me on [The Renegade Coder](h
 - :apple: [The Other Side of Letters of Recommendation](https://therenegadecoder.com/teach/the-other-side-of-letters-of-recommendation/)
 - :black_nib: [Yet Another Consequence of Car-Centric Infrastructure](https://therenegadecoder.com/blog/yet-another-consequence-of-car-centric-infrastructure/)
 - :apple: [What’s More Important: Having Knowledge or Knowing How to Access Knowledge?](https://therenegadecoder.com/teach/whats-more-important-having-knowledge-or-knowing-how-to-access-knowledge/)
-- :black_nib: [Generative AI Lets You Be as Delusional as a CEO](https://therenegadecoder.com/blog/generative-ai-lets-you-be-as-delusional-as-a-ceo/)
 
 Also, here are some fun links you can use to support my work.
 
@@ -33,4 +64,4 @@ Also, here are some fun links you can use to support my work.
 
 ***
 
-This document was automatically rendered on 2026-12-04 using [SnakeMD](https://www.snakemd.io).
+This document was automatically rendered on 2026-12-12 using [SnakeMD](https://www.snakemd.io).
