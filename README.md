@@ -1,25 +1,27 @@
 # Welcome to My Profile!
 
-This week's code snippet, Baklava in Latte, is brought to you by [Subete](https://subete.jeremygrifski.com/en/latest/) and the [Sample Programs repo](https://sampleprograms.io/).
+This week's code snippet, Baklava in Forth, is brought to you by [Subete](https://subete.jeremygrifski.com/en/latest/) and the [Sample Programs repo](https://sampleprograms.io/).
 
-```Latte
-def printRepeatString(s:String, n:int)
-    if n > 0
-        for i in 1.to(n)
-            print(s)
+```Forth
+: baklava
+  ( for counter = -10 to 10 )
+  11 -10 do
+    i                       \ put outermost loop index on the stack
+    abs                     \ num-spaces = abs(counter)
+    dup spaces              \ output num-spaces " "
+    -2 * 21 +               \ num-stars = 21 - 2 * num-spaces
+    0 do [char] * emit loop \ for inner-counter = 0 to num-stars - 1, output "*"
+                            \ Source: https://rosettacode.org/wiki/Loops/For#Forth
+    cr
+    loop ;
 
-for i in (-10).to(10)
-    numSpaces:int = i
-    if numSpaces < 0
-        numSpaces = -numSpaces
-
-    printRepeatString(" ", numSpaces)
-    printRepeatString("*" , 21 - 2*numSpaces)
-    println()
+baklava
+bye
 ```
 
 Below you'll find an up-to-date list of articles by me on [The Renegade Coder](https://therenegadecoder.com). For ease of browsing, emojis let you know the article category (i.e., blog: :black_nib:, code: :computer:, meta: :thought_balloon:, teach: :apple:)
 
+- :black_nib: [Why I Will Continue to Reject Generative AI](https://therenegadecoder.com/blog/why-i-will-continue-to-reject-generative-ai/)
 - :thought_balloon: [The Season of Giving: 2025 & 2026](https://therenegadecoder.com/meta/the-season-of-giving-2025-2026/)
 - :black_nib: [Mourning What Once Was](https://therenegadecoder.com/blog/mourning-what-once-was/)
 - :apple: [r/Professors Is Right: College Teaching Is Painful Now](https://therenegadecoder.com/teach/r-professors-is-right-college-teaching-is-painful-now/)
@@ -29,7 +31,6 @@ Below you'll find an up-to-date list of articles by me on [The Renegade Coder](h
 - :black_nib: [I’m Dabbling in Dungeons & Dragons](https://therenegadecoder.com/blog/im-dabbling-in-dungeons-dragons/)
 - :black_nib: [Staying Relevant Is Holding You Back](https://therenegadecoder.com/blog/staying-relevant-is-holding-you-back/)
 - :black_nib: [Nobody Talks About What Actually Makes Japanese Difficult](https://therenegadecoder.com/blog/nobody-talks-about-what-actually-makes-japanese-difficult/)
-- :apple: [The Other Side of Letters of Recommendation](https://therenegadecoder.com/teach/the-other-side-of-letters-of-recommendation/)
 
 Also, here are some fun links you can use to support my work.
 
@@ -42,4 +43,4 @@ Also, here are some fun links you can use to support my work.
 
 ***
 
-This document was automatically rendered on 2026-12-25 using [SnakeMD](https://www.snakemd.io).
+This document was automatically rendered on 2027-01-01 using [SnakeMD](https://www.snakemd.io).
